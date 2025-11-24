@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="Pt-Br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title>Base de conhecimento | Amanda Silva</title>
+</head>
+<body>
+	<header>
+		<div class="logo-container">
+            <img src="assets/logo.png" alt="Logo de Aperto de Mãos Digital" class="header-logo">
+            <h1>Base de Conhecimento</h1>
+        </div>
+		<div class="search-container">
+			<input type="text" id="campo-busca" placeholder="Digite o nome do carro">
+			<button id="botao-busca">Buscar</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero" id="hero-section">
+			<div class="hero-img">
+				<img src="assets/ferrari-f80.jpg" alt="Ferrari-f80">
+			</div>
+			<div class="hero-text">
+				<h2>Explore nossa coleção de supers carros</h2>
+				<h3>Ferrari F80</h3>
+				<p>A Ferrari F80 é um hipercarro híbrido de produção limitada, sucessor do LaFerrari, revelado em outubro de 2024. Ele possui um motor V6 híbrido que entrega 1.200 cavalos de potência, aceleração de 0 a 100 km/h em cerca de 2,15 segundos, velocidade máxima de 350 km/h e um preço de aproximadamente R$ 22 milhões (US$ 3,9 milhões). A produção começou em 2025 e se encerra em 2027, com apenas 799 unidades.</p>
+				<a href="https://www.ferrari.com/en-EN/auto/f80" target="_blank" class="btn-ficha">Ver Ficha Técnica</a>
+			</div>
+		</section>
+
+		<p id="mensagem-vazia" class="mensagem-vazia" style="display: none;">Nenhum carro encontrado para a sua busca.</p>
+		<section class="card-container" id="card-container">
+		</section>
+	</main>
+
+	<footer class="footer">
+		<ul class="footer-links"> 
+		    <li><a href="https://github.com/SilvaLimaAmanda1">Github</a></li>
+		    <li><a href="https://ko-fi.com/amandasilva97506">Ko-fi</a></li>
+		    <li><a href="https://robbreport.com/motors/cars/">Robb Report (Carros)</a></li>
+		    <li><a href="https://www.revistaduasrodas.com.br/">Revista Duas Rodas (Motos)</a></li>
+		</ul>
+		<p>Devenvolvido por <a href="#">Desenvolvedora Web Amanda Silva |AS </a>&copy; 2025 todos os direitos reservados.</p>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
